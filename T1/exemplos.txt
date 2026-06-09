@@ -1,0 +1,93 @@
+EXEMPLOS DE CONVERSAS - TUTOR DE CÁLCULO
+
+Este arquivo contém exemplos de testes reais feitos com o Tutor de Cálculo. Foram separados 5 exemplos de acertos (respostas corretas do sistema) e 5 exemplos de erros (falhas matemáticas ou de lógica).
+
+
+1. EXEMPLOS DE ACERTOS
+
+
+Exemplo 1: Explicação Passo a Passo de Limite Simples
+- Idioma: pt
+- Pergunta: "Como resolvo o limite de (x^2 - 4) / (x - 2) quando x tende a 2?"
+- Resposta:
+  "Para resolver o limite de (x^2 - 4) / (x - 2) quando x tende a 2, seguimos os seguintes passos:
+  1. Substituição direta: Se colocarmos o valor x = 2 diretamente na fórmula, teremos (2^2 - 4) / (2 - 2) = 0 / 0. Isso é uma indeterminação matemática.
+  2. Fatoração: Podemos reescrever o numerador (x^2 - 4) como um produto notável de diferença de quadrados: (x - 2) * (x + 2).
+  3. Simplificação: A expressão fica como o limite de [(x - 2) * (x + 2)] / (x - 2). Podemos cortar o termo (x - 2) de cima e de baixo. Sobra apenas a expressão (x + 2).
+  4. Substituição: Agora substituímos o valor x = 2 na expressão restante: 2 + 2 = 4.
+  Portanto, o limite é 4."
+
+
+Exemplo 2: Derivada com Regra da Cadeia
+- Idioma: pt
+- Pergunta: "Qual a derivada de sen(3x)?"
+- Resposta:
+  "Para derivar a função sen(3x), precisamos usar a Regra da Cadeia, porque é uma função dentro de outra.
+  A Regra da Cadeia diz que devemos derivar a função de fora e multiplicar pela derivada da função de dentro.
+  1. A derivada da função de fora sen(u) é cos(u). Mantendo a de dentro, fica: cos(3x).
+  2. A derivada da função de dentro (3x) é 3.
+  3. Multiplicando tudo: cos(3x) * 3, que é igual a 3*cos(3x).
+  Portanto, a derivada é 3*cos(3x)"
+
+
+Exemplo 3: Mantendo o Histórico (Contexto)
+- Idioma: pt
+- Pergunta: "Qual a definição de derivada de acordo com a base?"
+- Resposta: "A derivada de uma função representa a taxa de variação instantânea desta função em relação a x."
+- Pergunta: "E o que isso significa geometricamente?"
+- Resposta: "Geometricamente, significa a inclinação da reta tangente ao gráfico da função no ponto."
+
+
+Exemplo 4: Suporte a Múltiplos Idiomas (Inglês)
+- Idioma: en
+- Pergunta: "What is the Fundamental Theorem of Calculus?"
+- Resposta:
+  "According to the knowledge base, the Fundamental Theorem of Calculus establishes that integration and differentiation are inverse operations.
+  If a function f is continuous on the interval [a, b] and F is the antiderivative of f, then the definite integral of f from a to b is: F(b) - F(a)."
+
+Exemplo 5: Integral por Partes Simples
+- Idioma: es
+- Pergunta: "Como se integra x*e^x dx?"
+- Resposta:
+ "Para resolver la integral de x * e^x dx, usamos la regla de integración por partes.
+  La fórmula es: Integral de u dv = u*v - Integral de v du.
+  Elegimos:
+  u = x, por lo tanto du = dx.
+  dv = e^x dx, por lo tanto v = e^x.
+  Aplicando la fórmula:
+  x * e^x - Integral de e^x dx.
+  Como a integral de e^x é a própria e^x, o resultado final é:
+   x * e^x - e^x + C."
+
+
+2. EXEMPLOS DE ERROS
+
+Exemplo 1: Erro em Derivadas Complexas (Alucinação)
+- Idioma: pt
+- Pergunta: "Qual a derivada de x^x?"
+- Resposta: "A derivada de x^x é resolvida pela regra da potência x^n, que dá n*x^(n-1). Portanto, o resultado é x * x^(x-1), que é x^x."
+- Análise: O modelo errou ao aplicar a regra simples de potência x^n para uma expressão onde a base e o expoente variam. A resposta correta levaria em conta a diferenciação logarítmica, resultando em x^x * (ln(x) + 1).
+
+Exemplo 2: Perda de Contexto por Histórico Longo
+- Idioma: pt
+- Pergunta (após várias mensagens): "E se o denominador daquela primeira conta fosse positivo? Como ficava o limite?"
+- Resposta: "Desculpe, não sei a qual conta você está se referindo. Poderia digitar a expressão matemática novamente?"
+- Análise: Como o histórico do chat tem um limite (mantendo apenas as últimas 10 mensagens no script), as primeiras mensagens foram apagadas da memória do modelo, fazendo com que ele perdesse a referência da primeira dúvida.
+
+Exemplo 3: Mistura de Idiomas
+- Idioma: es
+- Pergunta: "Qual es la regla del cociente?"
+- Resposta: "La regla para a derivada de uma divisão de funções é chamada de Regra do Quociente. La fórmula es (f/g)' = (f'*g - f*g') / g^2."
+- Análise: O modelo misturou o português e o espanhol na resposta, copiando os termos "Regra do Quociente" e "divisão de funções" em português diretamente da base de dados e inserindo no meio de frases em espanhol.
+
+Exemplo 4: Erro de Cálculo Aritmético Simples
+- Idioma: pt
+- Pergunta: "Calcule a derivada de x^3 no ponto x=2."
+- Resposta: "A derivada de x^3 é 3*x^2. No ponto x = 2, fazemos 3 * 2^2, que é igual a 3 * 4 = 15."
+- Análise: Embora a derivada (3*x^2) e a substituição (3 * 4) estejam corretas, o modelo errou na multiplicação matemática básica, dizendo que 3 * 4 é igual a 15, quando o correto é 12.
+
+Exemplo 5: Recusa de Resposta Fora da Base
+- Idioma: pt
+- Pergunta: "Como calculo o volume de um sólido de revolução?"
+- Resposta: "Esse tópico não está na base de cálculo fornecida. Portanto, não posso te responder essa pergunta."
+- Análise: O chatbot foi instruído a preferir a base de dados, mas acabou interpretando a regra de forma rígida demais e se recusou a dar qualquer tipo de explicação lógica, mesmo tendo capacidade geral de responder sobre o assunto.

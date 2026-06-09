@@ -1,0 +1,30 @@
+- CONCEITOS E DEFINIÇÕES DE CÁLCULO (REFERÊNCIA: WIKIPÉDIA)
+
+1. LIMITE (https://pt.wikipedia.org/wiki/Limite)
+"O limite de uma função é um conceito fundamental da análise matemática e do cálculo infinitesimal. Ele serve para precisar a noção de aproximação de um ponto à medida que se aproxima de um determinado valor. É o bloco de construção básico para definir a continuidade de funções, as derivadas e as integrais.
+- Definição Formal (Limite de uma Função): Diz-se que o limite de f(x) quando x se aproxima de 'a' é 'L' se, para todo epsilon > 0, existe um delta > 0 tal que, se 0 < |x - a| < delta, então |f(x) - L| < epsilon.
+  Representação: lim (x->a) f(x) = L.
+- Propriedades Importantes:
+  * O limite de uma constante c é a própria constante: lim c = c.
+  * O limite da soma é a soma dos limites: lim [f(x) + g(x)] = lim f(x) + lim g(x).
+  * O limite do produto é o produto dos limites: lim [f(x) * g(x)] = lim f(x) * lim g(x).
+
+2. DERIVADA (https://pt.wikipedia.org/wiki/Derivada)
+A derivada de uma função f(x) representa a taxa de variação instantânea desta função em relação a x. Geometricamente, a derivada em um ponto representa a inclinação da reta tangente ao gráfico da função nesse ponto. O processo de encontrar a derivada é chamado de diferenciação.
+- Definição Matemática: É dada pelo limite do quociente de Newton (razão incremental):
+  f'(x) = lim (h->0) [f(x + h) - f(x)] / h
+- Regras de Derivação Notáveis:
+  * Regra do Produto: (f * g)' = f' * g + f * g'
+  * Regra do Quociente: (f / g)' = (f' * g - f * g') / (g^2)
+  * Regra da Cadeia (para compostas): d/dx [f(g(x))] = f'(g(x)) * g'(x)
+  * Derivadas Básicas: d/dx(x^n) = n*x^(n-1); d/dx(e^x) = e^x; d/dx(sin(x)) = cos(x).
+
+3. INTEGRAL (https://pt.wikipedia.org/wiki/Integral)
+A integral de uma função é um conceito que generaliza a soma de infinitas parcelas infinitesimalmente pequenas (soma contínua). Foi originalmente desenvolvida para determinar a área sob uma curva no plano cartesiano.
+- Teorema Fundamental do Cálculo: Estabelece que a integração e a diferenciação são operações inversas. Se f é contínua em [a,b] e F é a primitiva de f (F'=f), então a integral definida de f de a até b é:
+  Integral_a^b f(x) dx = F(b) - F(a).
+- Tipos de Integrais:
+  * Integral Definida: Retorna um número real correspondente à área líquida sob a curva entre limites a e b.
+  * Integral Indefinida (Antiderivada/Primitiva): Representa a família de funções que, ao serem derivadas, resultam na função integrada. Representa-se por: Integral f(x) dx = F(x) + C.
+  * Integrais básicas: Integral x^n dx = [x^(n+1)]/(n+1) + C (para n != -1); Integral (1/x) dx = ln(|x|) + C.
+"
